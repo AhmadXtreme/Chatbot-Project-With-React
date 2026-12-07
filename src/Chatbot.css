@@ -1,0 +1,90 @@
+/* *{
+    box-sizing: border-box;
+} */
+
+body{
+    font-family:Arial;
+    margin-top:0px;
+    margin-bottom:0px;
+    
+}
+
+.app-container{
+    max-width:600px;
+    margin-left:auto;
+    margin-right:auto;
+    height:100vh;
+    display:flex;
+    flex-direction: column;
+
+}
+
+.input-container{
+    margin-bottom:20px;
+    display:flex;
+    margin-bottom: 60px;
+}
+
+.send-button{
+    background-color:green;
+    color:white;
+    border:none;
+    border-radius:5px ;
+    padding:10px 20px;
+    font-size:15px;
+    margin-left:10px;
+    cursor: pointer;
+}
+
+.input{
+    padding:10px 20px;
+    font-size:15px;
+    border-radius:10px;
+    border-width:1px;
+    flex-grow:1;
+    
+}
+
+.user-message{
+    display:flex;
+    justify-content: flex-end;
+    align-items:start;
+
+}
+
+.robot-message{
+    display: flex;
+    align-items:start;
+}
+
+.messages{
+    background-color:rgb(238, 238, 238);
+    padding:15px 20px;
+    border-radius:10px;
+    max-width:300px;
+    margin-left:10px;
+    margin-right:10px;
+    margin-bottom:20px;
+    white-space: pre-wrap;
+}
+
+.message-container{
+    margin-top:20px;
+    flex-grow:1;
+    overflow: scroll;
+    scrollbar-width: none;
+}
+
+.welcome-message{
+    text-align: center;
+    color: gray;
+}
+
+.loading{
+    height:45px;
+    margin:-15px;
+}
+.welcome-message{
+    font-weight: bold;
+    color:black;
+}
